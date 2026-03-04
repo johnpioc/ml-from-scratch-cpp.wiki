@@ -1,5 +1,3 @@
-# Getting Started
-
 Integrating this library as a Git Submodule is the recommended approach for C++ projects. This ensures that the library remains part of your repository's version control without cluttering your main commit history.
 
 ### Prerequisites
