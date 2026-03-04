@@ -4,6 +4,3 @@
 
 ###  Models
 * [[Linear Regression]]
-
-### 🛠️ Tuning
-* [[Regression Evaluation Metrics]]
