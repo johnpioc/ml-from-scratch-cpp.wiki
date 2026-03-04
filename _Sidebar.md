@@ -1,6 +1,6 @@
 ### 🚀 Getting Started
 * [[Home]]
-* [[Installation]]
+* [[Getting Started]]
 
 ###  Models
 * [[Linear Regression]]
