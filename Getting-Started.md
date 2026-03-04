@@ -24,3 +24,29 @@ git submodule add https://github.com/johnpioc/ml-from-scratch-cpp external/jmll
 # Initialise and pull the source code
 git submodule update --init --recursive
 ```
+
+### 2. Configuring CMake
+
+To let your project know how to build and link the library, add these lines to your `CMakeLists.txt` file
+
+```CMake
+# 1. Add the submodule directory
+add_subdirectory(external/jmll)
+
+# 2. Link the library to your executable or target
+# Replace 'your_project_name' with your actual target name
+target_link_libraries(your_project_name PRIVATE ml_library_target)
+```
+
+### 3. Updating the Library
+
+To keep up with updates to the repository, you can update your submodule to the latest version with 
+
+```shell
+cd external/jmll
+git checkout main
+git pull
+cd ../..
+git add external/jmll
+git commit -m "fix(dependencies): Update ML library to latest version"
+```
