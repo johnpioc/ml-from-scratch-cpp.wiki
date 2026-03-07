@@ -1,4 +1,4 @@
-Different metrics can be used for regression models for two main reasons:
+Different metrics can be used for regression models for three main reasons:
 
 - **Model Performance Evaluation**: calling `.evaluate()` on a regression model will return the given metric
 - **Cross Validation**: calling `.crossValidate()` on a regression model will return the average of the given metric across `k` folds
