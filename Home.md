@@ -1,12 +1,10 @@
 # John's Machine Learning Library
 
-A C++23 library designed for low-latency statistical modelling and machine learning.
+A C++20 library designed for low-latency statistical modelling and machine learning.
 
 ### 🚀 Quick Links
 
-- **[Getting Started]()**: Build instructions for macOS / Linux
-- **[Models]()**: Documentation for different ML models such as Linear Regression
-- **[Tuning]()**: How to use different fitting policies, evaluation metrics and the grid searcher
+- **[Getting Started](https://github.com/johnpioc/ml-from-scratch-cpp/wiki/Getting-Started)**: Build instructions for macOS / Linux
 
 ### 🧠 Motivation
 I'm a third-year Computer-Science and Mathematics student at the University of Queensland 

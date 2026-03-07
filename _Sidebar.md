@@ -4,3 +4,6 @@
 
 ###  Models
 * [[Linear Regression]]
+
+### Metrics
+* [[Regression Metrics]]

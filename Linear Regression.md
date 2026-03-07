@@ -5,6 +5,34 @@ $$ \hat{y} = \beta_0 + \beta_1x_1 + \beta_2x_2 + \cdots + \beta_px_p$$
 where $p$ is the number of predictors. 
 
 ```C++
+LinearRegression<FittingPolicy, EvaluationMetric> model;
+```
+
+### Public Methods
+```C++ 
+void fit(Matrix& x, Vector& y);
+```
+Fits the model and estimates the coefficients using the given feature matrix and label vector. 
+
+```C++
+Vector predict(Matrix& x);
+```
+Predicts labels using a given feature matrix and the estimated coefficients
+
+
+```C++
+double evaluate(Vector& yPred, Vector& yTrue);
+``` 
+Returns an evaluation statistic, such as $R^2$ based on true and predicted values of the label vector.
+
+```C++
+double crossValidate(Matrix& x, Vector& y, int numOfFolds)
+```
+Performs $k$-fold cross-validation using the given feature matrix and label vector as training data, returning an average test statistic amongst all folds.
+
+
+### Usage Example
+```C++
 #include <jmll/core/matrix.hpp>
 #include <jmll/core/vector.hpp>
 #include <jmll/models/linear_regression.hpp>
@@ -36,7 +64,7 @@ int main() {
 
 Here we are retrieving the [Boston]() dataset which gives us a train-test split that we can use to fit the linear regression model to consequently make predictions and get an R squared value to evaluate how well our model fits the data.
 
-### Fitting Methods
+### Fitting Policies
 There are several available methods to estimate coefficients $\beta = (\beta_0 + \beta_1 + \cdots + \beta_p)$. 
 
 **Ordinary Least Squares**
@@ -99,3 +127,6 @@ int main() {
     LinearRegression<Ridge> model(lambda);
 }
 ```
+
+### Evaluation Metrics
+The linear regression can utilise several different evaluation metrics which can be useful for methods such as `.evaluate()` and `.crossValidate()`. For a list of all regression metrics with example usage, see the [Regression Metrics](https://github.com/johnpioc/ml-from-scratch-cpp/wiki/Regression-Metrics) page.
