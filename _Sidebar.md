@@ -1,4 +1,4 @@
-### 🚀 Getting Started
+### Getting Started
 * [[Home]]
 * [[Getting Started]]
 
@@ -7,3 +7,8 @@
 
 ### Metrics
 * [[Regression Metrics]]
+
+### Utilities
+* [[Train Test Split]]
+* [[Datasets]]
+* [[Grid Searcher]]
